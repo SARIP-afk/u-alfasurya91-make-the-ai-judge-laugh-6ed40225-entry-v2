@@ -10,7 +10,9 @@
 // universal as "take it offline"). K3 favours this line: "promoted twice"
 // is a sharper, more logical surprise than a random visual — the twist
 // reframes the ticket as an employee of the bureaucracy, promoted for
-// doing nothing. K4 is a clear win (81 vs 135 chars, two clean sentences
+// doing nothing. The premise needs no setup beyond the two dates: March
+// to June is the whole escalation, and "promoted twice" is the punchline.
+// K4 is a clear win (81 vs 135 chars, two clean sentences
 // in one breath). K5 favours it too: a promoted ticket is a fresher angle
 // than a meeting in disguise. Runner-up was the hi-vis vest ("be more
 // visible"). Full comparison:
